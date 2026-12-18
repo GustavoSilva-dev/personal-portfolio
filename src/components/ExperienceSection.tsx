@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import ParticleView from "./UI/ParticleText";
+import ExperienceCard from "./ExperienceCard";
 
 function ExperienceSection() {
     return (
@@ -28,31 +29,20 @@ function ExperienceSection() {
                         transition={{ duration: 0.65, ease: "easeInOut", delay: 0.25 }}
                         viewport={{ once: true }}
                         className="flex flex-col gap-6">
-                            <div className="terminal-block p-6 hover:border-primary-container transition-all relative group duration-300 overflow-hidden">
-                                <div
-                                    className="absolute right-0 top-0 bottom-0 w-5 scale-105 rotate-10 bg-[linear-gradient(hsla(0,100%,68%,1)_0%,hsla(0,100%,64%,1)_50%,hsla(0,81%,33%,1)_100%,teal)] opacity-100 z-0">
-                                </div>
-                                <div className="flex justify-between items-start mb-2">
-                                    <h3 className="font-headline-md text-xl text-on-surface font-bold">TAAK</h3>
-                                    <span className="font-code-sm text-code-sm text-on-surface-variant">Presente</span>
-                                </div>
-                                <h4 className="font-code-sm text-primary-container mb-4">Estagiário de Desenvolvimento</h4>
-                                <p className="font-body-md text-body-md text-on-surface-variant mb-4">
-                                    Atuação no ecossistema Salesforce, desenvolvendo soluções customizadas utilizando Apex e
-                                    Lightning Web Components (LWC). Participação ativa em integrações de sistemas e
-                                    automação de processos.
-                                </p>
-                                <div className="flex flex-wrap gap-2 mt-4">
-                                    <span
-                                        className="font-code-sm text-code-sm text-on-surface-variant border border-[#333333] px-2 py-1 bg-[#1A1A1A] hover:border-white hover:text-white duration-200 cursor-default">Salesforce</span>
-                                    <span
-                                        className="font-code-sm text-code-sm text-on-surface-variant border border-[#333333] px-2 py-1 bg-[#1A1A1A] hover:border-white hover:text-white duration-200 cursor-default">Apex</span>
-                                    <span
-                                        className="font-code-sm text-code-sm text-on-surface-variant border border-[#333333] px-2 py-1 bg-[#1A1A1A] hover:border-white hover:text-white duration-200 cursor-default">LWC</span>
-                                    <span
-                                        className="font-code-sm text-code-sm text-on-surface-variant border border-[#333333] px-2 py-1 bg-[#1A1A1A] hover:border-white hover:text-white duration-200 cursor-default">Integrações</span>
-                                </div>
-                            </div>
+                            <ExperienceCard
+                                company="Vivo | Telefônica Brasil"
+                                role="Estagiário em Análise de Sistemas"
+                                period="Out. 2026 - Presente"
+                                description="Atuação no desenvolvimento e manutenção de sistemas corporativos, contribuindo para a evolução de aplicações internas e automação de processos. Experiência com tecnologias do ecossistema .NET, utilizando C#, ASP.NET e Entity Framework."
+                                technologies={["C#", "ASP.NET", "Entity Framework", ".NET"]}
+                            />
+                            <ExperienceCard
+                                company="TAAK"
+                                role="Estagiário de Desenvolvimento"
+                                period="Ago. 2026 - Set. 2026"
+                                description="Atuação no ecossistema Salesforce."
+                                technologies={["Salesforce", "Apex"]}
+                            />
                         </motion.div>
                     </motion.div>
 
@@ -75,20 +65,13 @@ function ExperienceSection() {
                             whileInView={{ opacity: 1, y: 0, filter: "blur(0px)" }}
                             transition={{ duration: 0.65, ease: "easeInOut", delay: 0.25 }}
                             viewport={{ once: true }}
-                            className="terminal-block p-6 hover:border-primary-container transition-all relative group duration-300 overflow-hidden">
-                                <div
-                                    className="absolute right-0 top-0 bottom-0 w-5 scale-105 rotate-10 bg-[linear-gradient(hsla(0,100%,68%,1)_0%,hsla(0,100%,64%,1)_50%,hsla(0,81%,33%,1)_100%,teal)] opacity-100 z-0">
-                                </div>
-                                <div className="flex justify-between items-start mb-2">
-                                    <h3 className="font-headline-md text-xl text-on-surface font-bold">
-                                        FIAP (Faculdade de Informática e Administração Paulista)</h3>
-                                </div>
-                                <h4 className="font-code-sm text-primary-container mb-2">Análise e Desenvolvimento de Sistemas • 2 anos
-                                </h4>
-                                <p className="font-body-md text-body-md text-on-surface-variant">
-                                    Ensino Superior (Graduação). Foco em engenharia de software, arquitetura de sistemas,
-                                    desenvolvimento web e mobile, e inteligência artificial.
-                                </p>
+                            className="relative">
+                                <ExperienceCard
+                                    company="FIAP (Faculdade de Informática e Administração Paulista)"
+                                    role="Análise e Desenvolvimento de Sistemas • 2 anos"
+                                    description="Ensino Superior (Graduação). Foco em engenharia de software, arquitetura de sistemas, desenvolvimento web e mobile, e inteligência artificial."
+                                    technologies={[]}
+                                />
                             </motion.div>
 
                             <motion.div 
@@ -96,18 +79,13 @@ function ExperienceSection() {
                             whileInView={{ opacity: 1, y: 0, filter: "blur(0px)" }}
                             transition={{ duration: 0.65, ease: "easeInOut", delay: 0.25 }}
                             viewport={{ once: true }}
-                            className="terminal-block p-6 hover:border-primary-container transition-all relative group duration-300 overflow-hidden">
-                                <div
-                                    className="absolute right-0 top-0 bottom-0 w-5 scale-105 rotate-10 bg-[linear-gradient(hsla(0,100%,68%,1)_0%,hsla(0,100%,64%,1)_50%,hsla(0,81%,33%,1)_100%,teal)] opacity-100 z-0">
-                                </div>
-                                <div className="flex justify-between items-start mb-2">
-                                    <h3 className="font-headline-md text-xl text-on-surface font-bold">CEAP (Centro Educacional Assistencial Profisionalizante)</h3>
-                                </div>
-                                <h4 className="font-code-sm text-primary-container mb-2">Técnico em Informática • 2 anos</h4>
-                                <p className="font-body-md text-body-md text-on-surface-variant">
-                                    Curso Técnico. Fundamentos de programação, manutenção de computadores, redes e banco de
-                                    dados.
-                                </p>
+                            className="relative">
+                                <ExperienceCard
+                                    company="CEAP (Centro Educacional Assistencial Profisionalizante)"
+                                    role="Técnico em Informática • 2 anos"
+                                    description="Curso Técnico. Fundamentos de programação, manutenção de computadores, redes e banco de dados."
+                                    technologies={[]}
+                                />
                             </motion.div>
                         </div>
                     </motion.div>
