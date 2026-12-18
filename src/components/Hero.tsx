@@ -9,7 +9,8 @@ function Hero() {
         "CONSOLE.LOG('OLÁ, MUNDO!')",
         "SYSTEM.OUT.PRINTLN('OLÁ, MUNDO!')",
         "PRINT('OLÁ, MUNDO!')",
-        "SYSTEM.DEBUG('OLÁ, MUNDO!')"
+        "SYSTEM.DEBUG('OLÁ, MUNDO!')",
+        "CONSOLE.WRITELINE('OLÁ, MUNDO')"
     ] 
 
     return (

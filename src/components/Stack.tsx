@@ -38,11 +38,11 @@ function Stack() {
             <div className="terminal-block p-1 rounded-2xl">
                 <div className="bg-[#1A1A1A] px-4 py-2 border-b border-[#333333] flex items-center">
                     <div className="flex gap-2">
-                        <span className="mac-dots dot-red"></span>
-                        <span className="mac-dots dot-yellow"></span>
-                        <span className="mac-dots dot-green"></span>
+                        <span className="mac-dots dot-red animate-ping"></span>
+                        <span className="mac-dots dot-yellow animate-ping"></span>
+                        <span className="mac-dots dot-green animate-ping"></span>
                     </div>
-                    <span className="ml-4 font-code-sm text-code-sm text-on-surface-variant">skills.json</span>
+                    <span className="ml-3 font-code-sm text-code-sm text-on-surface-variant">skills.json</span>
                 </div>
                 <div className="p-8 bg-[#0A0A0A]">
                     <div className="grid grid-cols-4 lg:grid-cols-6 gap-4">

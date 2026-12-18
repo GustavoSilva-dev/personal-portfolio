@@ -4,9 +4,9 @@ import Header from "./components/Header"
 import Hero from './components/Hero'
 import ExperienceSection from './components/ExperienceSection'
 import ProjectsSection from './components/ProjectsSection'
-import SideRays from "../@/components/SideRays"
 import Lenis from "lenis"
 import TargetCursor from "../@/components/TargetCursor"
+import Customized from "./components/UI/SmokeBackground"
 import Stack from './components/Stack'
 
 function App() {
@@ -40,7 +40,7 @@ function App() {
         cursorColorOnTarget="#000000"
       />
 
-      <SideRays className="fixed inset-0 z-0" />
+      <Customized className="fixed" opacity={0.4}/>
       <div className="relative z-10">
         <Header />
         <Hero />

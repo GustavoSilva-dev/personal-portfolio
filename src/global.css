@@ -30,14 +30,20 @@ html {
 
 .dot-red {
     background-color: #ff5f56;
+    height: 5px;
+    width: 5px;
 }
 
 .dot-yellow {
     background-color: #ffbd2e;
+    height: 5px;
+    width: 5px;
 }
 
 .dot-green {
     background-color: #27c93f;
+    height: 5px;
+    width: 5px;
 }
 
 .glass-nav {
