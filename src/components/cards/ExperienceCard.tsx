@@ -17,6 +17,7 @@ function ExperienceCard({ company, role, period, description, technologies }: Ex
                 rest: { scale: 1 },
                 hover: {
                     scale: 1.05,
+                    boxShadow: "0px 0px 24px rgba(239, 68, 68, 0.25)",
                     transition: { duration: 0.10, ease: "easeInOut" }
                 }
             }}
@@ -24,10 +25,11 @@ function ExperienceCard({ company, role, period, description, technologies }: Ex
             className="terminal-block rounded-lg bg-[linear-gradient(135deg,#1A1A1A_0%,#2A1015_100%)] p-6 hover:border-primary-container transition-all relative group duration-300 overflow-hidden">
             <motion.div
                 variants={{
-                    rest: { right: 0, x: 0 },
+                    rest: { right: 0, x: 0, filter: "brightness(1)" },
                     hover: {
                         right: "100%",
                         x: "100%",
+                        filter: "brightness(0.5)",
                         transition: { duration: 0.5, ease: "easeInOut" }
                     }
                 }}
@@ -36,13 +38,13 @@ function ExperienceCard({ company, role, period, description, technologies }: Ex
             </motion.div>
             <div className="relative z-10">
                 <div className="flex justify-between items-start mb-2">
-                    <h3 className="font-headline-md text-xl text-on-surface font-bold">{company}</h3>
+                    <h3 className="font-headline-md text-lg text-on-surface font-bold">{company}</h3>
                     {period && (
-                        <span className="font-code-sm text-code-sm text-on-surface-variant">{period}</span>
+                        <span className="font-code-sm text-xs text-on-surface-variant">{period}</span>
                     )}
                 </div>
-                <h4 className={`font-code-sm text-primary-container ${technologies.length > 0 ? "mb-4" : "mb-2"}`}>{role}</h4>
-                <p className={`font-body-md text-body-md text-on-surface-variant ${technologies.length > 0 ? "mb-4" : ""}`}>
+                <h4 className={`font-code-sm text-sm text-primary-container ${technologies.length > 0 ? "mb-4" : "mb-2"}`}>{role}</h4>
+                <p className={`font-body-md text-sm text-on-surface-variant ${technologies.length > 0 ? "mb-4" : ""}`}>
                     {description}
                 </p>
                 {technologies.length > 0 && (
@@ -50,7 +52,7 @@ function ExperienceCard({ company, role, period, description, technologies }: Ex
                         {technologies.map((technology) => (
                             <span
                                 key={technology}
-                                className="font-code-sm text-code-sm text-on-surface-variant border border-[#333333] px-2 py-1 hover:border-white hover:text-white duration-200 cursor-default">
+                                className="font-code-sm text-xs text-on-surface-variant border border-[#333333] px-2 py-1 hover:border-white hover:text-white duration-200 cursor-default">
                                 {technology}
                             </span>
                         ))}
