@@ -1,6 +1,5 @@
 import "../index.css"
 import { motion } from "framer-motion";
-import { SquigglyText } from "../../@/components/ui/squiggly-text"
 
 function Header() {
     return (
