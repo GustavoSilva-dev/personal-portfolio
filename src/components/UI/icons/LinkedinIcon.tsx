@@ -1,5 +1,3 @@
-import React from 'react';
-
 const LinkedinIcon = ({
   size = 40,
   color = '#ffffff',
