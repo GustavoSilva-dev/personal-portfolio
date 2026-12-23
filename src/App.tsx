@@ -8,6 +8,7 @@ import Lenis from "lenis"
 import TargetCursor from "../@/components/TargetCursor"
 import Customized from "./components/UI/SmokeBackground"
 import Stack from './components/Stack'
+import CertificationSection from './components/CertificationsSection'
 
 function App() {
   useEffect(() => {
@@ -47,6 +48,7 @@ function App() {
         <ExperienceSection />
         <ProjectsSection />
         <Stack/>
+        <CertificationSection/>
       </div>
     </div>
   )

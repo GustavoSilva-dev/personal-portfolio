@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 import { WritingAnimation } from "./UI/WritingAnimation";
 import foto from "../assets/photo.jpeg"
 import GradientText from "./UI/gradient-text";
-import CardsComponent from "./CardsComponent";
+import CardsComponent from "./cards/CardsComponent";
 
 function Hero() {
     const lista: string[] = [
@@ -51,13 +51,13 @@ function Hero() {
                     whileInView={{ opacity: 1, y: 0, filter: "blur(0px)" }}
                     viewport={{ once: true, margin: "-50px" }}
                     transition={{ duration: 1.2, ease: "easeInOut" }}
-                    className="font-headline-md text-headline-md text-on-surface-variant mb-4 font-code-sm">Desenvolvedor
+                    className="font-headline-md text-headline-md text-on-surface-variant mb-4 font-code-sm">Dev.
                     Full Stack</motion.h2>
                 <motion.p initial={{ opacity: 0, y: 30, filter: "blur(5px)" }}
                     whileInView={{ opacity: 1, y: 0, filter: "blur(0px)" }}
                     viewport={{ once: true, margin: "-50px" }}
                     transition={{ duration: 1.4, ease: "easeInOut" }}
-                    className="font-body-lg text-body-lg text-on-surface-variant max-w-xl leading-relaxed"
+                    className="font-body-lg text-body-md text-on-surface-variant max-w-xl leading-relaxed"
                 >
                     Desenvolvedor Full Stack focado em arquitetar sistemas escaláveis e interfaces de
                     alta performance. Experiência prática em desenvolvimento de APIs REST, deploy e integração, banco de dados e IA para produtividade.

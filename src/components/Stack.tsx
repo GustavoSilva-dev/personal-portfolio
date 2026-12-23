@@ -42,12 +42,12 @@ const skills: Skill[] = [
     { name: "Prisma", icon: SiPrisma },
     { name: "C#", icon: TbBrandCSharp },
     { name: "ASP.NET", icon: SiDotnet },
-    { name: "IA", icon: FaBrain },
+    { name: "IA Aplicada", icon: FaBrain },
 ];
 
 function Stack() {
     return (
-        <section className="col-span-4 md:col-span-12 pt-32 mx-auto w-full max-w-[85%] self-center items-center" id="stack">
+        <section className="col-span-4 md:col-span-12 pt-32 mx-auto w-full max-w-[85%] bg-self-center items-center" id="stack">
             <div className="flex items-center gap-1 mb-12">
                 <h2 className="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface uppercase tracking-tight font-bold text-primary-container tracking-widest">
                     <ParticleView text="STACK"/>
@@ -59,26 +59,27 @@ function Stack() {
                 <div className="bg-[#1A1A1A] px-4 py-2 border-b border-[#333333] flex items-center">
                     <div className="flex gap-2">
                         <span className="mac-dots dot-red animate-ping"></span>
-                        <span className="mac-dots dot-yellow animate-ping"></span>
-                        <span className="mac-dots dot-green animate-ping"></span>
+                        <span className="mac-dots dot-yellow animate-ping delay-150"></span>
+                        <span className="mac-dots dot-green animate-ping delay-300"></span>
                     </div>
                     <span className="ml-3 font-code-sm text-code-sm text-on-surface-variant">skills.json</span>
                 </div>
-                <div className="p-8 bg-[#0A0A0A]">
+                <div className="p-8 bg-[linear-gradient(135deg,#1A1A1A_0%,#2A1015_100%)]">
                     <div className="grid grid-cols-4 lg:grid-cols-6 gap-4">
                         {skills.map((skill) => (
-                            <div
+                            <button
+                                type="button"
                                 key={skill.name}
-                                className="border border-[#333333] p-6 flex flex-col items-center justify-center gap-4 hover:border-primary-container hover:text-primary-container transition-all group bg-surface-card/50"
+                                className="stack-skill-button p-6 flex flex-col items-center justify-center gap-4"
                             >
                                 <skill.icon
                                     aria-hidden="true"
-                                    className="text-4xl text-border-muted group-hover:text-primary-container group-hover:scale-110 transition-all"
+                                    className="stack-skill-icon text-4xl text-border-muted transition-all"
                                 />
-                                <span className="font-code-sm text-code-sm text-on-surface-variant group-hover:text-primary-container">
+                                <span className="stack-skill-label font-code-sm text-code-sm text-on-surface-variant">
                                     {skill.name}
                                 </span>
-                            </div>
+                            </button>
                         ))}
                     </div>
                 </div>

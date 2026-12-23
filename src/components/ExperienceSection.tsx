@@ -1,13 +1,12 @@
 import { motion } from "framer-motion";
 import ParticleView from "./UI/ParticleText";
-import ExperienceCard from "./ExperienceCard";
+import ExperienceCard from "./cards/ExperienceCard";
 
 function ExperienceSection() {
     return (
         <div>
             <section className="col-span-4 md:col-span-12 mb-32 p-15 mt-20" id="experiencia">
                 <div className="flex flex-col gap-8 justify-center md:!grid md:grid-cols-2 md:gap-20 ">
-
                     <motion.div
                         initial={{ opacity: 0, y: 30, filter: "blur(5px)" }}
                         whileInView={{ opacity: 1, y: 0, filter: "blur(0px)" }}
