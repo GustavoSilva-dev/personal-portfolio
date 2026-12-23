@@ -1,28 +1,48 @@
 import ParticleView from "./UI/ParticleText";
+import { FaBrain } from "react-icons/fa";
+import { DiJava } from "react-icons/di";
+import { TbBrandCSharp } from "react-icons/tb";
+import {
+    SiDocker,
+    SiDotnet,
+    SiExpress,
+    SiJavascript,
+    SiMongodb,
+    SiMysql,
+    SiPostgresql,
+    SiPrisma,
+    SiReact,
+    SiSpringboot,
+    SiSpringsecurity,
+    SiSupabase,
+    SiTailwindcss,
+    SiTypescript,
+} from "react-icons/si";
+import type { IconType } from "react-icons";
 
 type Skill = {
     name: string;
-    icon: string;
+    icon: IconType;
 };
 
 const skills: Skill[] = [
-    { name: "Java", icon: "terminal" },
-    { name: "JavaScript", icon: "javascript" },
-    { name: "TypeScript", icon: "data_object" },
-    { name: "React", icon: "integration_instructions" },
-    { name: "Tailwind CSS", icon: "style" },
-    { name: "Spring Boot", icon: "eco" },
-    { name: "Spring Security", icon: "security" },
-    { name: "Docker", icon: "dns" },
-    { name: "MySQL", icon: "database" },
-    { name: "PostgreSQL", icon: "storage" },
-    { name: "Supabase", icon: "cloud" },
-    { name: "MongoDB", icon: "folder_open" },
-    { name: "ExpressJS", icon: "api" },
-    { name: "Prisma", icon: "layers" },
-    { name: "C#", icon: "code" },
-    { name: "ASP.NET", icon: "web" },
-    { name: "IA", icon: "smart_toy" },
+    { name: "Java", icon: DiJava },
+    { name: "JavaScript", icon: SiJavascript },
+    { name: "TypeScript", icon: SiTypescript },
+    { name: "React", icon: SiReact },
+    { name: "Tailwind CSS", icon: SiTailwindcss },
+    { name: "Spring Boot", icon: SiSpringboot },
+    { name: "Spring Security", icon: SiSpringsecurity },
+    { name: "Docker", icon: SiDocker },
+    { name: "MySQL", icon: SiMysql },
+    { name: "PostgreSQL", icon: SiPostgresql },
+    { name: "Supabase", icon: SiSupabase },
+    { name: "MongoDB", icon: SiMongodb },
+    { name: "ExpressJS", icon: SiExpress },
+    { name: "Prisma", icon: SiPrisma },
+    { name: "C#", icon: TbBrandCSharp },
+    { name: "ASP.NET", icon: SiDotnet },
+    { name: "IA", icon: FaBrain },
 ];
 
 function Stack() {
@@ -51,9 +71,10 @@ function Stack() {
                                 key={skill.name}
                                 className="border border-[#333333] p-6 flex flex-col items-center justify-center gap-4 hover:border-primary-container hover:text-primary-container transition-all group bg-surface-card/50"
                             >
-                                <span className="material-symbols-outlined text-4xl text-border-muted group-hover:text-primary-container group-hover:scale-110 transition-all">
-                                    {skill.icon}
-                                </span>
+                                <skill.icon
+                                    aria-hidden="true"
+                                    className="text-4xl text-border-muted group-hover:text-primary-container group-hover:scale-110 transition-all"
+                                />
                                 <span className="font-code-sm text-code-sm text-on-surface-variant group-hover:text-primary-container">
                                     {skill.name}
                                 </span>
