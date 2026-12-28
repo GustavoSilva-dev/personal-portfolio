@@ -4,6 +4,7 @@ import Header from "./components/Header"
 import Hero from './components/Hero'
 import ExperienceSection from './components/ExperienceSection'
 import ProjectsSection from './components/ProjectsSection'
+import ContactSection from './components/ContactSection'
 import Lenis from "lenis"
 import TargetCursor from "../@/components/TargetCursor"
 import Customized from "./components/UI/SmokeBackground"
@@ -49,6 +50,7 @@ function App() {
         <ProjectsSection />
         <Stack/>
         <CertificationSection/>
+        <ContactSection/>
       </div>
     </div>
   )

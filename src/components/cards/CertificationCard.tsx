@@ -1,5 +1,7 @@
 import { motion } from "framer-motion";
 import { FaCertificate } from "react-icons/fa";
+import { useState } from "react";
+import { IoIosStar } from "react-icons/io";
 
 export interface CertificationCardProps {
     title: string;
@@ -16,6 +18,8 @@ function CertificationCard({
     description,
     credentialUrl,
 }: CertificationCardProps) {
+    const [isHover, setIsHover] = useState(false);
+
     return (
         <motion.article
             initial="rest"
@@ -27,6 +31,8 @@ function CertificationCard({
                     transition: { duration: 0.1, ease: "easeInOut" },
                 },
             }}
+            onHoverStart={() => setIsHover(true)}
+            onHoverEnd={() => setIsHover(false)}
             transition={{ duration: 0.1, ease: "easeInOut" }}
             className="terminal-block h-full relative overflow-hidden rounded-lg bg-[linear-gradient(135deg,#1A1A1A_0%,#2A1015_100%)] p-5 transition-all duration-300 hover:border-primary-container"
         >
@@ -44,13 +50,14 @@ function CertificationCard({
                 aria-hidden="true"
                 className="absolute top-0 bottom-0 z-0 w-5 scale-110 rotate-10 bg-[linear-gradient(hsla(0,100%,68%,1)_0%,hsla(0,100%,64%,1)_50%,hsla(0,81%,33%,1)_100%,teal)] opacity-100"
             />
-            <div className="relative z-10">
+            <div className="relative z-10 flex flex-col justify-center h-full">
                 <div className="mb-4 flex items-start justify-between gap-4">
                     <div className="flex items-start gap-3">
-                        <FaCertificate
+                        <IoIosStar
                             aria-hidden="true"
-                            className="mt-1 shrink-0 text-2xl text-primary-container animate-spin"
+                            className={`mt-1 shrink-0 text-primary-container animate-pulse ${isHover ? 'text-5xl rotate-[-5deg]' : 'text-4xl rotate-0'} duration-500 transition-all`}
                         />
+                        
                         <div>
                             <h3 className="line-clamp-2 font-headline-md text-md font-bold text-on-surface">
                                 {title}
