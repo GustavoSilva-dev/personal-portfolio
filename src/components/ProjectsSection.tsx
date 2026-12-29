@@ -17,16 +17,23 @@ type Project = ProjectViewData & {
 
 const projects: Project[] = [
     {
+        title: "BarberSync",
+        technologies: ["React", "TypeScript", "Spring Security", "Spring Boot", "Docker", "JUnit", "Github Actions", "Google Antigravity"],
+        description: "SaaS ERP multi-barbearia para gestão operacional, agendamento e controle financeiro. <br/><br/>O foco técnico do projeto vai além do CRUD tradicional: a arquitetura está sendo modelada com isolamento multi-tenant, prevenção de race conditions em agendamentos simultâneos, autenticação robusta com JWT e refresh tokens, controle de acesso por perfil (RBAC) e trilha de auditoria. <br/><br/>O projeto já conta com mais de 40 testes unitários e de integração em funcionamento e segue em desenvolvimento ativo, com evolução planejada para dashboards financeiros, gestão de equipe/horários e integração com meios de pagamento.",
+        image: barbersyncImage,
+        status: "EM_DESENVOLVIMENTO",
+    },
+    {
         title: "Road Help",
-        technologies: ["React", "Node.js", "ExpressJS", "TomTom Maps API", "MongoDB"],
-        description: "Software de GPS dedicado para veículos de carga, com geração otimizada de rotas para determinadas escalas de veículos. <br/><br/>A aplicação permite o usuário cadastrar um veículo de carga, determinando altura, largura e comprimento, e automaticamente viabiliza rotas conforme o veículo especificado, com distância em KM e tempo estimado. <br/><br/>São apresentadas duas rotas, a rota vermelha (que representa uma rota convencional de um veículo) e a rota azul (que representa a rota otimizada para veículos de carga). <br/><br/>O projeto ganhou destaque ao ser um dos finalistas da FEBRACE de 2026, na categoria de Engenharia.",
+        technologies: ["React", "Node.js", "ExpressJS", "TomTom Maps API", "MongoDB", "PWA"],
+        description: "Software de GPS dedicado para veículos de carga, com geração otimizada de rotas para determinadas escalas de veículos. <br/><br/>A aplicação permite o usuário cadastrar um veículo de carga, determinando altura, largura e comprimento, e automaticamente viabiliza rotas conforme o veículo especificado, com distância em KM e tempo estimado, utilizando a integração de serviços da TomTom Maps API para coleta de dados e registros urbanos. <br/><br/>São apresentadas duas rotas, a rota vermelha (que representa uma rota convencional de um veículo) e a rota azul (que representa a rota otimizada para veículos de carga). <br/><br/>O projeto ganhou destaque ao ser um dos finalistas da FEBRACE de 2026, na categoria de Engenharia.",
         image: roadhelpImage,
         githubUrl: "https://github.com/GustavoSilva-dev/RoadHelp"
     },
     {
         title: "TaskCoin",
-        technologies: ["React", "Java", "Spring Boot", "Docker", "PostgreSQL", "Supabase"],
-        description: "Plataforma de gerenciamento e gamificação de tarefas familiares com sistema de recompensas e streak diário, permitindo aos responsáveis auditarem tarefas. <br/><br/>O TaskCoin é uma plataforma web e mobile (PWA) desenvolvida para transformar a rotina familiar por meio da gamificação. A aplicação permite que pais gerenciem, acompanhem e incentivem a consistência de hábitos saudáveis e tarefas diárias de seus filhos, que acumulam moedas virtuais (TaskCoins) para resgatar recompensas reais acordadas em família. <br/><br/>Além disso, a aplicação permite um ecossistema de níveis no painel dos filhos, com até 10 níveis atribuíveis, e uma mecânica de ofensiva, captando os dias sequenciais de prática de tarefas, focando em estimular as crianças a utilizarem o aplicativo e a realizarem tarefas cadastradas de maneira regular.",
+        technologies: ["React", "Java", "Spring Boot", "Docker", "PostgreSQL", "Supabase", "PWA"],
+        description: "App PWA de gerenciamento e gamificação de tarefas familiares com sistema de recompensas e streak diário, permitindo aos responsáveis auditarem tarefas. <br/><br/>O TaskCoin é uma plataforma web e mobile (PWA) desenvolvida para transformar a rotina familiar por meio da gamificação. A aplicação permite que pais gerenciem, acompanhem e incentivem a consistência de hábitos saudáveis e tarefas diárias de seus filhos, que acumulam moedas virtuais (TaskCoins) para resgatar recompensas reais acordadas em família. <br/><br/>Além disso, a aplicação permite um ecossistema de níveis no painel dos filhos, com até 10 níveis atribuíveis, e uma mecânica de ofensiva, captando os dias sequenciais de prática de tarefas, focando em estimular as crianças a utilizarem o aplicativo e a realizarem tarefas cadastradas de maneira regular.",
         image: taskcoinImage,
     },
     {
@@ -48,13 +55,6 @@ const projects: Project[] = [
         image: vollmedImage,
     },
     {
-        title: "BarberSync",
-        technologies: ["React", "TypeScript", "Spring Security", "Spring Boot", "Docker", "JUnit", "Github Actions"],
-        description: "SaaS ERP multi-barbearia para gestão operacional, agendamento e controle financeiro. <br/><br/>O foco técnico do projeto vai além do CRUD tradicional: a arquitetura está sendo modelada com isolamento multi-tenant, prevenção de race conditions em agendamentos simultâneos, autenticação robusta com JWT e refresh tokens, controle de acesso por perfil (RBAC) e trilha de auditoria. <br/><br/>O projeto já conta com mais de 40 testes unitários e de integração em funcionamento e segue em desenvolvimento ativo, com evolução planejada para dashboards financeiros, gestão de equipe/horários e integração com meios de pagamento.",
-        image: barbersyncImage,
-        status: "EM_DESENVOLVIMENTO",
-    },
-    {
         title: "Tech Solutions S.A.",
         technologies: ["Java 8", "Java Swing", "MySQL", "JDBC"],
         description: "Sistema Desktop para gestão de acesso de um estacionamento, com controle e gestão de entrada e saída de veículos e visitantes.",
@@ -69,7 +69,7 @@ function ProjectsSection() {
     return (
         <>
             <section
-                className="mx-auto w-full min-w-0 max-w-[90%] px-5 py-10 sm:px-6 md:py-12 lg:px-10"
+                className="mx-auto mb-32 w-full min-w-0 max-w-[90%] px-5 py-10 sm:px-6 md:py-12 lg:px-10"
                 id="projetos"
             >
                 <motion.div

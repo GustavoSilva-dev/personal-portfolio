@@ -17,7 +17,7 @@ function ExperienceCard({ company, role, period, description, technologies }: Ex
                 rest: { scale: 1 },
                 hover: {
                     scale: 1.05,
-                    boxShadow: "0px 0px 24px rgba(239, 68, 68, 0.25)",
+                    boxShadow: "0px 0px 24px rgba(239, 68, 68, 0.31)",
                     transition: { duration: 0.10, ease: "easeInOut" }
                 }
             }}
@@ -52,7 +52,7 @@ function ExperienceCard({ company, role, period, description, technologies }: Ex
                         {technologies.map((technology) => (
                             <span
                                 key={technology}
-                                className="font-code-sm text-xs text-on-surface-variant border border-[#333333] px-2 py-1 hover:border-white hover:text-white duration-200 cursor-default">
+                                className="font-code-sm text-xs text-on-surface-variant border border-[#333333] px-2 py-1 hover:border-primary-container hover:text-white duration-200 cursor-default">
                                 {technology}
                             </span>
                         ))}

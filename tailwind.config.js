@@ -9,7 +9,7 @@ module.exports = {
         extend: {
             "colors": {
                 "on-error": "#690005",
-                "outline-variant": "#544342",
+                "outline-variant": "#750600",
                 "surface-dim": "#131313",
                 "on-surface-variant": "#d9c1c0",
                 "secondary-fixed": "#e2e2e2",

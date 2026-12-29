@@ -12,17 +12,17 @@ function CardsComponent() {
             whileInView={{ opacity: 1, y: 0, filter: "blur(0px)" }}
             viewport={{ once: true, margin: "-50px" }}
             transition={{ duration: 1.6, ease: "easeInOut" }}
-            className="flex gap-4 mt-4 w-full">
+            className="mt-4 flex w-full flex-col gap-3 sm:flex-row sm:gap-4">
 
             <motion.a 
             whileHover={{ scale: 1.05 }}
             onMouseEnter={() => setIsHover1(true)} 
             onMouseLeave={() => setIsHover1(false)} 
-            className="bg-[linear-gradient(135deg,#1A1A1A_0%,#2A1015_100%)] terminal-block p-4 flex items-center justify-between group transition-all relative overflow-hidden rounded-xl"
+            className="group relative flex w-full items-center justify-between overflow-hidden rounded-xl bg-[linear-gradient(135deg,#1A1A1A_0%,#2A1015_100%)] p-4 transition-all sm:w-auto"
                 href="#">
 
                 <motion.div
-                className="absolute left-0 w-10 h-10  bg-[linear-gradient(90deg,hsla(0,100%,68%,1)_0%,hsla(0,100%,64%,1)_50%,hsla(0,81%,33%,1)_100%,teal)] rounded-full"
+                className="absolute left-0 w-10 h-10  bg-[linear-gradient(90deg,hsla(0,86%,53%,1)_0%,hsla(0,82%,50%,1)_50%,hsla(0,68%,20%,1)_100%,teal)] rounded-full"
                 animate={{
                     scale: isHover1 ? 10 : 0,
                 }}
@@ -55,16 +55,16 @@ function CardsComponent() {
                         x: isHover1 ? 0 : -24,
                         visibility: isHover1 ? "visible" : "hidden"
                     }}
-                    className="material-symbols-outlined text-primary-container text-sm opacity-60 group-hover:opacity-100 transition-opacity ml-3 z-50">download</motion.span>
+                    className="material-symbols-outlined !text-xs text-primary-container opacity-60 group-hover:opacity-100 transition-opacity ml-3 z-50">download</motion.span>
             </motion.a>
 
             <motion.a 
             whileHover={{ scale: 1.05 }}
             onMouseEnter={() => setIsHover2(true)} 
             onMouseLeave={() => setIsHover2(false)} 
-            className="bg-[linear-gradient(135deg,#1A1A1A_0%,#2A1015_100%)] terminal-block p-4 flex items-center justify-between group transition-all relative overflow-hidden rounded-xl">
+            className="group relative flex w-full items-center justify-between overflow-hidden rounded-xl bg-[linear-gradient(135deg,#1A1A1A_0%,#2A1015_100%)] p-4 transition-all sm:w-auto">
                 <motion.div
-                className="absolute left-0 w-10 h-10 bg-[linear-gradient(90deg,hsla(0,100%,68%,1)_0%,hsla(0,100%,64%,1)_50%,hsla(0,81%,33%,1)_100%,teal)] rounded-full"
+                className="absolute left-0 w-10 h-10 bg-[linear-gradient(90deg,hsla(0,86%,53%,1)_0%,hsla(0,82%,50%,1)_50%,hsla(0,68%,20%,1)_100%,teal)] rounded-full"
                 animate={{
                     scale: isHover2 ? 10 : 0,
                 }}
@@ -97,18 +97,18 @@ function CardsComponent() {
                         x: isHover2 ? 0 : -24,
                         visibility: isHover2 ? "visible" : "hidden"
                     }}
-                    className="material-symbols-outlined text-primary-container text-sm opacity-60 group-hover:opacity-100 transition-opacity ml-3 z-50">arrow_forward</motion.span>
+                    className="material-symbols-outlined !text-xs text-primary-container opacity-60 group-hover:opacity-100 transition-opacity ml-3 z-50">arrow_forward</motion.span>
             </motion.a>
 
             <motion.a 
             whileHover={{ scale: 1.05 }}
             onMouseEnter={() => setIsHover3(true)} 
             onMouseLeave={() => setIsHover3(false)} 
-            className="bg-[linear-gradient(135deg,#1A1A1A_0%,#2A1015_100%)] terminal-block p-4 flex items-center justify-between group transition-all relative overflow-hidden rounded-xl"
+            className="group relative flex w-full items-center justify-between overflow-hidden rounded-xl bg-[linear-gradient(135deg,#1A1A1A_0%,#2A1015_100%)] p-4 transition-all sm:w-auto"
                 href="#">
 
                 <motion.div
-                className="absolute left-0 w-10 h-10  bg-[linear-gradient(90deg,hsla(0,100%,68%,1)_0%,hsla(0,100%,64%,1)_50%,hsla(0,81%,33%,1)_100%,teal)] rounded-full"
+                className="absolute left-0 w-10 h-10  bg-[linear-gradient(90deg,hsla(0,86%,53%,1)_0%,hsla(0,82%,50%,1)_50%,hsla(0,68%,20%,1)_100%,teal)] rounded-full"
                 animate={{
                     scale: isHover3 ? 10 : 0,
                 }}
@@ -140,7 +140,7 @@ function CardsComponent() {
                         x: isHover3 ? 0 : -24,
                         visibility: isHover3 ? "visible" : "hidden"
                     }}
-                    className="material-symbols-outlined text-sm opacity-60 group-hover:opacity-100 transition-opacity ml-3 z-50">person_add</motion.span>
+                    className="material-symbols-outlined !text-xs opacity-60 group-hover:opacity-100 transition-opacity ml-3 z-50">person_add</motion.span>
             </motion.a>
         </motion.div>
     )
