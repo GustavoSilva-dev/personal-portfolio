@@ -69,7 +69,7 @@ function ProjectsSection() {
     return (
         <>
             <section
-                className="mx-auto w-full min-w-0 max-w-[90%] px-5 py-10 sm:px-6 md:py-12 lg:px-10"
+                className="mx-auto mb-32 w-full min-w-0 max-w-[90%] px-5 py-10 sm:px-6 md:py-12 lg:px-10"
                 id="projetos"
             >
                 <motion.div

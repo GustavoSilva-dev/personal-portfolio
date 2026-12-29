@@ -69,7 +69,7 @@ function ParticleText({
         initial={{ opacity: 0, scale: 0.8 }}
         animate={{ opacity: 1, scale: 1 }}
         transition={{ duration: 1, ease: "easeOut" }}
-        className="relative z-10 font-headline-lg-mobile text-headline-lg-mobile md:text-headline-md text-on-surface font-bold"
+        className="relative z-10 font-headline-lg-mobile text-headline-lg-mobile text-on-surface font-bold"
         style={{
           textShadow: "2px 2px 1px #8a0000",
         }}

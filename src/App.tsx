@@ -10,6 +10,7 @@ import TargetCursor from "../@/components/TargetCursor"
 import Customized from "./components/UI/SmokeBackground"
 import Stack from './components/Stack'
 import CertificationSection from './components/CertificationsSection'
+import Footer from './components/Footer'
 
 function App() {
   useEffect(() => {
@@ -51,6 +52,7 @@ function App() {
         <Stack/>
         <CertificationSection/>
         <ContactSection/>
+        <Footer />
       </div>
     </div>
   )

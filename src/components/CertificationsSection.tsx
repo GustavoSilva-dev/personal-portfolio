@@ -144,7 +144,7 @@ function CertificationSection() {
     return (
         <>
             <section
-                className="mx-auto w-full min-w-0 max-w-[90%] mb-32 px-5 py-10 sm:px-6 md:py-12 lg:px-10"
+                className="mx-auto mb-32 w-full min-w-0 max-w-[90%] px-5 py-10 sm:px-6 md:py-12 lg:px-10"
                 id="certificacoes"
             >
                 <motion.div
@@ -165,12 +165,12 @@ function CertificationSection() {
                     whileInView={{ opacity: 1, y: 0, filter: "blur(0px)" }}
                     transition={{ duration: 0.65, ease: "easeInOut", delay: 0.25 }}
                     viewport={{ once: true }}
-                    className="custom-scrollbar grid min-w-0 snap-x snap-mandatory grid-flow-col grid-rows-[repeat(2,17rem)] auto-cols-[calc(50%-0.75rem)] gap-6 overflow-x-auto overscroll-x-contain pb-4"
+                    className="custom-scrollbar grid min-w-0 snap-x snap-mandatory grid-flow-col grid-rows-[minmax(17rem,auto)] auto-cols-[100%] gap-4 overflow-x-auto overscroll-x-contain pb-4 md:grid-rows-[repeat(2,17rem)] md:auto-cols-[calc(50%-0.75rem)] md:gap-6"
                 >
                     {certifications.map((certification, index) => (
                         <div
                             key={`${certification.title}-${certification.issuedAt}-${index}`}
-                            className="h-full snap-start"
+                            className="h-full min-h-[17rem] snap-start"
                         >
                             <CertificationCard {...certification} />
                         </div>

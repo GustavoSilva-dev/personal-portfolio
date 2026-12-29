@@ -53,9 +53,9 @@ function CertificationCard({
                 aria-hidden="true"
                 className="absolute top-0 bottom-0 z-0 w-5 scale-110 scale-y-200 rotate-10 bg-[linear-gradient(hsla(0,100%,68%,1)_0%,hsla(0,100%,64%,1)_50%,hsla(0,81%,33%,1)_100%,teal)] opacity-100"
             />
-            <div className="relative z-10 flex flex-col justify-center h-full">
-                <div className="mb-4 flex items-start justify-between gap-4">
-                    <div className="flex items-start gap-3">
+            <div className="relative z-10 flex h-full flex-col justify-center">
+                <div className="mb-4 flex flex-col gap-2 md:flex-row md:items-start md:justify-between md:gap-4">
+                    <div className="flex min-w-0 items-start gap-3">
                         <GiAchievement
                             aria-hidden="true"
                             className={`mt-1 shrink-0 opacity-40 text-primary-container animate-ping ${isHover ? 'text-5xl rotate-[-5deg]' : 'text-4xl rotate-0'} duration-500 transition-all absolute z-0`}
@@ -65,8 +65,8 @@ function CertificationCard({
                             className={`mt-1 shrink-0 text-primary-container ${isHover ? 'text-5xl rotate-[-5deg]' : 'text-4xl rotate-0'} duration-500 transition-all relative z-100`}
                         />
                         
-                        <div>
-                            <h3 className="line-clamp-2 font-headline-md text-md font-bold text-on-surface max-w-[calc(100%-2.5rem)]">
+                        <div className="min-w-0 flex-1 md:flex-none">
+                            <h3 className="line-clamp-2 break-words font-headline-md text-md font-bold text-on-surface md:max-w-[calc(100%-2.5rem)]">
                                 {title}
                             </h3>
                             <p className="line-clamp-2 font-code-sm text-code-sm text-primary-container">
@@ -74,7 +74,7 @@ function CertificationCard({
                             </p>
                         </div>
                     </div>
-                    <span className="shrink-0 font-code-sm text-code-sm text-on-surface-variant">
+                    <span className="shrink-0 self-end whitespace-nowrap font-code-sm text-code-sm text-on-surface-variant md:self-auto">
                         {issuedAt}
                     </span>
                 </div>
@@ -94,7 +94,7 @@ function CertificationCard({
                             </span>
                         ))}
                         {time && (
-                            <span className="border border-primary-container/60 bg-primary-container/10 px-2 py-1 font-code-sm text-[10px] text-primary-container">
+                            <span className="border border-primary-container/60 bg-primary-container/10 px-2 py-1 font-code-sm text-[12px] text-primary-container">
                                 {time}h
                             </span>
                         )}

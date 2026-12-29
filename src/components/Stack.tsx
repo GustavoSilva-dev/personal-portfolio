@@ -48,20 +48,21 @@ const skills: Skill[] = [
 
 function Stack() {
     return (
-        <section className="col-span-4 md:col-span-12 mb-32 pt-32 mx-auto w-full max-w-[85%] bg-self-center items-center" id="stack">
-            <motion.div
-                initial={{ opacity: 0, y: 30, filter: "blur(5px)" }}
-                whileInView={{ opacity: 1, y: 0, filter: "blur(0px)" }}
-                transition={{ duration: 0.65, ease: "easeInOut", delay: 0.25 }}
-                viewport={{ once: true }}
+        <motion.section
+            initial={{ opacity: 0, y: 30, filter: "blur(5px)" }}
+            whileInView={{ opacity: 1, y: 0, filter: "blur(0px)" }}
+            transition={{ duration: 0.65, ease: "easeInOut", delay: 0.25 }}
+            viewport={{ once: true }}
+            className="col-span-4 md:col-span-12 mb-32 py-10 md:py-12 mx-auto w-full max-w-[85%] bg-self-center items-center" id="stack">
+            <div
                 className="mb-8 flex items-center gap-3 sm:mb-12 sm:gap-4"
             >
                 <h2 className="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface uppercase tracking-tight font-bold text-primary-container tracking-widest">
-                    <ParticleView text="STACK"/>
+                    <ParticleView text="STACK" />
                 </h2>
                 <div className="font-code-sm text-code-sm text-primary-container ml-4">[02]</div>
                 <div className="h-[1px] bg-outline-variant flex-grow"></div>
-            </motion.div>
+            </div>
             <div className="terminal-block p-1 rounded-2xl">
                 <div className="bg-[#1A1A1A] px-4 py-2 border-b border-[#333333] flex items-center">
                     <div className="flex gap-2">
@@ -72,12 +73,12 @@ function Stack() {
                     <span className="ml-3 font-code-sm text-code-sm text-on-surface-variant">skills.json</span>
                 </div>
                 <div className="p-8 bg-[linear-gradient(135deg,#1A1A1A_0%,#2A1015_100%)]">
-                    <div className="grid grid-cols-4 lg:grid-cols-6 gap-4">
+                    <div className="grid grid-cols-2 gap-4 sm:grid-cols-4 lg:grid-cols-5">
                         {skills.map((skill) => (
                             <button
                                 type="button"
                                 key={skill.name}
-                                className="stack-skill-button p-6 flex flex-col items-center justify-center gap-4"
+                                className="stack-skill-button flex min-w-0 flex-col items-center justify-center gap-4 p-4 sm:p-6"
                             >
                                 <skill.icon
                                     aria-hidden="true"
@@ -91,7 +92,7 @@ function Stack() {
                     </div>
                 </div>
             </div>
-        </section>
+        </motion.section>
     );
 }
 

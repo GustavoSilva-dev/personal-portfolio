@@ -5,14 +5,14 @@ import ExperienceCard from "./cards/ExperienceCard";
 function ExperienceSection() {
     return (
         <div>
-            <section className="col-span-4 md:col-span-12 mb-32 p-15 mt-20" id="experiencia">
-                <div className="flex flex-col gap-8 justify-center md:!grid md:grid-cols-2 md:gap-20 ">
+            <section className="col-span-4 md:col-span-12 mb-32 px-5 py-10 md:px-15 md:py-12" id="experiencia">
+                <div className="flex flex-col gap-8 justify-center md:!grid md:grid-cols-[1.2fr_1.2fr] md:gap-20 ">
                     <motion.div
                         initial={{ opacity: 0, y: 30, filter: "blur(5px)" }}
                         whileInView={{ opacity: 1, y: 0, filter: "blur(0px)" }}
                         transition={{ duration: 0.65, ease: "easeInOut", delay: 0.25 }}
                         viewport={{ once: true }}
-                        className="min-w-0 ml-20">
+                        className="min-w-0 md:ml-20">
                         <motion.div 
                         whileInView={{ opacity: 1, y: 0, filter: "blur(0px)" }}
                         className="flex items-center gap-4 mb-8">
@@ -46,7 +46,7 @@ function ExperienceSection() {
                     </motion.div>
 
                     <motion.div
-                        className="flex flex-col gap-5 mr-20">
+                        className="flex flex-col gap-5 md:mr-20">
                         <div className="flex items-center gap-4 mb-3">
                             <motion.h2
                                 initial={{ opacity: 0, y: 30, filter: "blur(5px)" }}
