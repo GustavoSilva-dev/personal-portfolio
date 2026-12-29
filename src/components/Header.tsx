@@ -35,11 +35,6 @@ function Header() {
                 whileHover={{ backgroundColor: "#531b1b", border: "0.5px solid red", translateY: -2 }}
                 transition={{ duration: 0.2 }}
                 className="font-headline-md text-white text-md font-bold uppercase px-2 rounded-lg transition-colors duration-200"
-                    href="#sobre">Sobre</motion.a>
-                <motion.a 
-                whileHover={{ backgroundColor: "#531b1b", border: "0.5px solid red", translateY: -2 }}
-                transition={{ duration: 0.2 }}
-                className="font-headline-md text-white text-md font-bold uppercase px-2 rounded-lg transition-colors duration-200"
                     href="#contato">Contato</motion.a>
             </div>
             <div className="md:flex items-center gap-4">

@@ -47,11 +47,10 @@ const projects: Project[] = [
         description: "API RESTful completa de controle de uma clínica médica, com controle de fluxo de consultas e testes unitários e de integração.",
         image: vollmedImage,
     },
-
     {
         title: "BarberSync",
-        technologies: ["React", "TypeScript", "Java", "Spring Boot", "Docker", "Tailwind", "Next.js"],
-        description: "SAAS ERP completo de gestão de uma barbearia, com dashboards e agendamento. <br/><br/>O desenvolvimento ainda está em estágios iniciais, na qual será implementado race conditions, APIs de pagamento, dashboard de controle financeiro, controle e rastreabilidade de funcionários, segurança, refresh tokens, etc.",
+        technologies: ["React", "TypeScript", "Spring Security", "Spring Boot", "Docker", "JUnit", "Github Actions"],
+        description: "SaaS ERP multi-barbearia para gestão operacional, agendamento e controle financeiro. <br/><br/>O foco técnico do projeto vai além do CRUD tradicional: a arquitetura está sendo modelada com isolamento multi-tenant, prevenção de race conditions em agendamentos simultâneos, autenticação robusta com JWT e refresh tokens, controle de acesso por perfil (RBAC) e trilha de auditoria. <br/><br/>O projeto já conta com mais de 40 testes unitários e de integração em funcionamento e segue em desenvolvimento ativo, com evolução planejada para dashboards financeiros, gestão de equipe/horários e integração com meios de pagamento.",
         image: barbersyncImage,
         status: "EM_DESENVOLVIMENTO",
     },
@@ -73,35 +72,35 @@ function ProjectsSection() {
                 className="mx-auto w-full min-w-0 max-w-[90%] px-5 py-10 sm:px-6 md:py-12 lg:px-10"
                 id="projetos"
             >
-            <motion.div
-                initial={{ opacity: 0, y: 30, filter: "blur(5px)" }}
-                whileInView={{ opacity: 1, y: 0, filter: "blur(0px)" }}
-                transition={{ duration: 0.65, ease: "easeInOut", delay: 0.25 }}
-                viewport={{ once: true }}
-                className="mb-8 flex items-center gap-3 sm:mb-12 sm:gap-4"
-            >
-                <div className="h-px grow bg-outline-variant" />
-                <h2 className="shrink-0 font-headline-lg-mobile text-headline-lg-mobile tracking-tight font-bold text-primary-container">
-                    <ParticleView text="PROJETOS" />
-                </h2>
-                <div className="ml-1 shrink-0 font-code-sm text-code-sm text-primary-container sm:ml-4">[01]</div>
-            </motion.div>
+                <motion.div
+                    initial={{ opacity: 0, y: 30, filter: "blur(5px)" }}
+                    whileInView={{ opacity: 1, y: 0, filter: "blur(0px)" }}
+                    transition={{ duration: 0.65, ease: "easeInOut", delay: 0.25 }}
+                    viewport={{ once: true }}
+                    className="mb-8 flex items-center gap-3 sm:mb-12 sm:gap-4"
+                >
+                    <div className="h-px grow bg-outline-variant" />
+                    <h2 className="shrink-0 font-headline-lg-mobile text-headline-lg-mobile tracking-tight font-bold text-primary-container">
+                        <ParticleView text="PROJETOS" />
+                    </h2>
+                    <div className="ml-1 shrink-0 font-code-sm text-code-sm text-primary-container sm:ml-4">[01]</div>
+                </motion.div>
 
-            <motion.div
-                initial={{ opacity: 0, y: 30, filter: "blur(5px)" }}
-                whileInView={{ opacity: 1, y: 0, filter: "blur(0px)" }}
-                transition={{ duration: 0.65, ease: "easeInOut", delay: 0.25 }}
-                viewport={{ once: true }}
-                className="custom-scrollbar flex min-w-0 snap-x snap-mandatory gap-4 overflow-x-auto pb-4"
-            >
-                {projects.map((project) => (
-                    <ProjectCard
-                        key={project.title}
-                        project={project}
-                        onSelect={setSelectedProject}
-                    />
-                ))}
-            </motion.div>
+                <motion.div
+                    initial={{ opacity: 0, y: 30, filter: "blur(5px)" }}
+                    whileInView={{ opacity: 1, y: 0, filter: "blur(0px)" }}
+                    transition={{ duration: 0.65, ease: "easeInOut", delay: 0.25 }}
+                    viewport={{ once: true }}
+                    className="custom-scrollbar flex min-w-0 snap-x snap-mandatory gap-4 overflow-x-auto pb-4"
+                >
+                    {projects.map((project) => (
+                        <ProjectCard
+                            key={project.title}
+                            project={project}
+                            onSelect={setSelectedProject}
+                        />
+                    ))}
+                </motion.div>
             </section>
             <ProjectView project={selectedProject} onClose={closeProject} />
         </>
