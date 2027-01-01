@@ -11,8 +11,8 @@ const resend = new Resend("teste");
 export async function sendEmail(data: EmailData): Promise<string | null> {
     try {
         await resend.emails.send({
-            from: data.email,
-            to: "gustavosilvaxx25@gmail.com",
+            from: "onboarding@resend.dev",
+            to: "gustavinnsilva93@gmail.com",
             subject: data.assunto,
             html: `<p>${data.descricao}</p>`,
         });
