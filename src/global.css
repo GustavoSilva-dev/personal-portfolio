@@ -21,6 +21,48 @@ html {
     border-left: 1px solid #333333;
 }
 
+.experience-timeline {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    padding-left: 1.75rem;
+}
+
+.experience-timeline-item {
+    position: relative;
+}
+
+.experience-timeline-item::before {
+    content: "";
+    position: absolute;
+    top: 1.5rem;
+    left: -1.375rem;
+    z-index: 1;
+    width: 0.625rem;
+    height: 0.625rem;
+    border: 2px solid #ff5a5a;
+    border-radius: 50%;
+    background: #1a1a1a;
+    box-shadow: 0 0 10px rgba(255, 90, 90, 0.65);
+    transition: transform 250ms ease;
+}
+
+.experience-timeline-item:hover::before {
+    transform: scale(1.3);
+    background: #ff5a5a;
+    box-shadow: 0 0 20px rgba(255, 90, 90, 0.65);
+}
+
+.experience-timeline-item:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    top: 2.125rem;
+    left: -1.125rem;
+    width: 2px;
+    height: calc(100% + 0.875rem);
+    background: linear-gradient(to bottom, #ff5a5a, #750600);
+}
+
 .mac-dots {
     width: 12px;
     height: 12px;

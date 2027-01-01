@@ -15,11 +15,11 @@ function ContactSection() {
                 viewport={{ once: true }}
                 className="mb-8 flex items-center gap-3 sm:mb-12 sm:gap-4"
             >
-                <h2 className="shrink-0 font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg font-bold uppercase tracking-widest text-primary-container">
+                <h2 className="shrink-0 font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg font-bold uppercase text-primary-container">
                     <ParticleView text="CONTATO" />
                 </h2>
                 <div className="ml-1 shrink-0 font-code-sm text-code-sm text-primary-container sm:ml-4">[04]</div>
-                <div className="h-px grow bg-outline-variant" />
+                <div className="h-px grow bg-linear-to-r from-red-500 to-white-500" />
             </motion.div>
 
             <motion.div

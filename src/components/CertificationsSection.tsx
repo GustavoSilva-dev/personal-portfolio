@@ -154,7 +154,7 @@ function CertificationSection() {
                     viewport={{ once: true }}
                     className="mb-8 flex items-center gap-3 sm:mb-12 sm:gap-4"
                 >
-                    <div className="h-px grow bg-outline-variant" />
+                    <div className="h-px grow bg-linear-to-r from-white-500 to-red-500" />
                     <h2 className="shrink-0 font-headline-lg-mobile text-headline-lg-mobile tracking-tight font-bold text-primary-container">
                         <ParticleView text="CERTIFICAÇÕES" />
                     </h2>
