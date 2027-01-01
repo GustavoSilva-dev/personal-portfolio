@@ -1,6 +1,7 @@
 import { motion } from "framer-motion";
 import { useState } from "react";
 import { FaLinkedin, FaGithub } from "react-icons/fa";
+import Curriculo from "../../assets/Curriculo_Gustavo_Jan_2027.pdf";
 
 function CardsComponent() {
     const [isHover1, setIsHover1] = useState(false)
@@ -18,13 +19,12 @@ function CardsComponent() {
             whileHover={{ scale: 1.05 }}
             onMouseEnter={() => setIsHover1(true)} 
             onMouseLeave={() => setIsHover1(false)} 
-            className="group relative flex w-full items-center justify-between overflow-hidden rounded-xl bg-[linear-gradient(135deg,#1A1A1A_0%,#2A1015_100%)] p-4 transition-all sm:w-auto"
-                href="#">
+            className="group relative flex w-full items-center justify-between overflow-hidden rounded-xl bg-[linear-gradient(135deg,#1A1A1A_0%,#2A1015_100%)] p-4 transition-all sm:w-auto" href={Curriculo} download="Curriculo_Gustavo_2027.pdf">
 
                 <motion.div
                 className="absolute left-0 w-10 h-10  bg-[linear-gradient(90deg,hsla(0,86%,53%,1)_0%,hsla(0,82%,50%,1)_50%,hsla(0,68%,20%,1)_100%,teal)] rounded-full"
                 animate={{
-                    scale: isHover1 ? 10 : 0,
+                    scale: isHover1 ? 16 : 0,
                 }}
                 transition={{
                     ease: "easeInOut",
@@ -62,11 +62,11 @@ function CardsComponent() {
             whileHover={{ scale: 1.05 }}
             onMouseEnter={() => setIsHover2(true)} 
             onMouseLeave={() => setIsHover2(false)} 
-            className="group relative flex w-full items-center justify-between overflow-hidden rounded-xl bg-[linear-gradient(135deg,#1A1A1A_0%,#2A1015_100%)] p-4 transition-all sm:w-auto">
+            className="group relative flex w-full items-center justify-between overflow-hidden rounded-xl bg-[linear-gradient(135deg,#1A1A1A_0%,#2A1015_100%)] p-4 transition-all sm:w-auto" href="https://github.com/GustavoSilva-dev" target="_blank">
                 <motion.div
                 className="absolute left-0 w-10 h-10 bg-[linear-gradient(90deg,hsla(0,86%,53%,1)_0%,hsla(0,82%,50%,1)_50%,hsla(0,68%,20%,1)_100%,teal)] rounded-full"
                 animate={{
-                    scale: isHover2 ? 10 : 0,
+                    scale: isHover2 ? 16 : 0,
                 }}
                 transition={{
                     ease: "easeInOut",
@@ -105,12 +105,12 @@ function CardsComponent() {
             onMouseEnter={() => setIsHover3(true)} 
             onMouseLeave={() => setIsHover3(false)} 
             className="group relative flex w-full items-center justify-between overflow-hidden rounded-xl bg-[linear-gradient(135deg,#1A1A1A_0%,#2A1015_100%)] p-4 transition-all sm:w-auto"
-                href="#">
+                href="https://www.linkedin.com/in/gustavo-silva-23575638b/" target="_blank">
 
                 <motion.div
                 className="absolute left-0 w-10 h-10  bg-[linear-gradient(90deg,hsla(0,86%,53%,1)_0%,hsla(0,82%,50%,1)_50%,hsla(0,68%,20%,1)_100%,teal)] rounded-full"
                 animate={{
-                    scale: isHover3 ? 10 : 0,
+                    scale: isHover3 ? 16 : 0,
                 }}
                 transition={{
                     ease: "easeInOut",

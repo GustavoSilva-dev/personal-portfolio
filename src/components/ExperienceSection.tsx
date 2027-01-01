@@ -27,21 +27,25 @@ function ExperienceSection() {
                         whileInView={{ opacity: 1, y: 0, filter: "blur(0px)" }}
                         transition={{ duration: 0.65, ease: "easeInOut", delay: 0.25 }}
                         viewport={{ once: true }}
-                        className="flex flex-col gap-6">
-                            <ExperienceCard
-                                company="Vivo | Telefônica Brasil"
-                                role="Estagiário em Análise de Sistemas"
-                                period="Out. 2026 - Presente"
-                                description="Atuação no desenvolvimento e manutenção de sistemas corporativos, contribuindo para a evolução de aplicações internas e automação de processos. Experiência com tecnologias do ecossistema .NET, utilizando C#, ASP.NET e Entity Framework."
-                                technologies={["C#", "ASP.NET", "Entity Framework", ".NET"]}
-                            />
-                            <ExperienceCard
-                                company="TAAK"
-                                role="Estagiário de Desenvolvimento"
-                                period="Ago. 2026 - Set. 2026"
-                                description="Atuação no ecossistema Salesforce."
-                                technologies={["Salesforce", "Apex"]}
-                            />
+                        className="experience-timeline">
+                            <div className="experience-timeline-item">
+                                <ExperienceCard
+                                    company="Vivo | Telefônica Brasil"
+                                    role="Estagiário em Análise de Sistemas"
+                                    period="Out. 2026 - Presente"
+                                    description="Atuação no desenvolvimento e manutenção de sistemas corporativos, contribuindo para a evolução de aplicações internas e automação de processos. Experiência com tecnologias do ecossistema .NET, utilizando C#, ASP.NET e Entity Framework."
+                                    technologies={["C#", "ASP.NET", "Entity Framework", ".NET"]}
+                                />
+                            </div>
+                            <div className="experience-timeline-item">
+                                <ExperienceCard
+                                    company="TAAK"
+                                    role="Estagiário de Desenvolvimento"
+                                    period="Ago. 2026 - Set. 2026"
+                                    description="Atuação no ecossistema Salesforce."
+                                    technologies={["Salesforce", "Apex"]}
+                                />
+                            </div>
                         </motion.div>
                     </motion.div>
 
@@ -58,13 +62,13 @@ function ExperienceSection() {
                                 <ParticleView text="Experiência Acadêmica"/>
                             </motion.h2>
                         </div>
-                        <div className="flex flex-col gap-6">
+                        <div className="experience-timeline">
                             <motion.div 
                             initial={{ opacity: 0, y: 30, filter: "blur(5px)" }}
                             whileInView={{ opacity: 1, y: 0, filter: "blur(0px)" }}
                             transition={{ duration: 0.65, ease: "easeInOut", delay: 0.25 }}
                             viewport={{ once: true }}
-                            className="relative">
+                            className="experience-timeline-item">
                                 <ExperienceCard
                                     company="FIAP (Faculdade de Informática e Administração Paulista)"
                                     role="Análise e Desenvolvimento de Sistemas • 2 anos"
@@ -78,7 +82,7 @@ function ExperienceSection() {
                             whileInView={{ opacity: 1, y: 0, filter: "blur(0px)" }}
                             transition={{ duration: 0.65, ease: "easeInOut", delay: 0.25 }}
                             viewport={{ once: true }}
-                            className="relative">
+                            className="experience-timeline-item">
                                 <ExperienceCard
                                     company="CEAP (Centro Educacional Assistencial Profisionalizante)"
                                     role="Técnico em Informática • 2 anos"

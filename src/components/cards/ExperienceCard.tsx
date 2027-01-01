@@ -16,7 +16,6 @@ function ExperienceCard({ company, role, period, description, technologies }: Ex
             variants={{
                 rest: { scale: 1 },
                 hover: {
-                    scale: 1.05,
                     boxShadow: "0px 0px 24px rgba(239, 68, 68, 0.31)",
                     transition: { duration: 0.10, ease: "easeInOut" }
                 }
